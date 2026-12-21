@@ -62,7 +62,7 @@ Install only the dependencies required by the prototype you intend to run. For t
 
 The assistant code loads a Gemini API key from an environment variable named `GEMINI_API_KEY`. Set it in your local environment or an untracked `.env` file before running a compatible prototype.
 
-Never commit API keys, tokens, logs containing personal data, or private files.
+Never commit API keys, tokens, logs containing personal data, or private files. The root `.env.example` lists the environment variables used by the credential-aware versions. Copy it to `.env` locally and fill in your own values. The desktop/network-share prototypes use `GEMINI_API_KEY`, `SMB_USERNAME`, and `SMB_PASSWORD`; some older iterations may require additional configuration.
 
 ## Remote WebSocket experiment
 
