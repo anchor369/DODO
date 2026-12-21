@@ -16,8 +16,8 @@ class VoiceEnabledSync:
     def __init__(self):
         self.server_ip = "192.168.9.63"  # FIB-By-Server
         self.share_name = "Shared"
-        self.username = "aadish"  # FIB login username
-        self.password = "1234"  # FIB password
+        self.username = os.environ.get("SMB_USERNAME")  # FIB login username
+        self.password = os.environ.get("SMB_PASSWORD")  # FIB password
         self.mapped_drive_letter = "S:"
         
         # Initialize voice engine
