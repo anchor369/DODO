@@ -956,7 +956,7 @@ class ScreenAIAssistant:
 
 if __name__ == "__main__":
     # Set default Gemini API key
-    default_api_key = "AIzaSyCK6YT332KT79i2JvgJ6Jjes76R2I1Dtk8"
+    default_api_key = "os.environ.get("GEMINI_API_KEY")"
     
     # Create and run application
     app = ScreenAIAssistant(api_key=default_api_key)
