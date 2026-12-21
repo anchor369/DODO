@@ -38,7 +38,7 @@ class AIVoiceFileManager:
         self.current_drive = "D:"  # Default to D: drive
         
         # Gemini API Key
-        self.GEMINI_API_KEY = "os.environ.get("GEMINI_API_KEY")"
+        self.GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
         
         # Initialize components
         self.setup_ai()
