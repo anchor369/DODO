@@ -28,7 +28,7 @@ class VoiceFileManager:
         self.current_drive = os.getcwd()[:2]  # Get current drive (e.g., "C:")
         
         # Initialize Gemini LLM
-        self.GEMINI_API_KEY = "os.environ.get("GEMINI_API_KEY")"
+        self.GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
         genai.configure(api_key=self.GEMINI_API_KEY)
         self.model = genai.GenerativeModel('gemini-2.0-flash')
         
