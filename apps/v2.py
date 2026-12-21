@@ -47,7 +47,7 @@ class VoiceFileManager:
         try:
             self.llm = ChatGoogleGenerativeAI(
                 model="gemini-2.0",
-                api_key="os.environ.get("GEMINI_API_KEY")",
+                api_key=os.environ.get("GEMINI_API_KEY"),
                 temperature=0,
                 timeout=60
             )
