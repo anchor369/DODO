@@ -12,7 +12,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain.schema.runnable import RunnableSequence
 
 # Configure Gemini (or other LLM)
-os.environ["GOOGLE_API_KEY"] = "AIzaSyCK6YT332KT79i2JvgJ6Jjes76R2I1Dtk8"
+os.environ["GOOGLE_API_KEY"] = "os.environ.get("GEMINI_API_KEY")"
 llm = ChatGoogleGenerativeAI(model="gemini-pro")
 
 # Base directory for file storage on the server
