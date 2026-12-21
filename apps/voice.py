@@ -32,13 +32,13 @@ class AIVoiceFileManager:
         # Network share configuration
         self.server_ip = "192.168.9.63"  # FIB-By-Server
         self.share_name = "Shared"
-        self.username = "aadish"  # FIB login username
-        self.password = "1234"  # FIB password
+        self.username = os.environ.get("SMB_USERNAME")  # FIB login username
+        self.password = os.environ.get("SMB_PASSWORD")  # FIB password
         self.mapped_drive_letter = "S:"
         self.current_drive = "D:"  # Default to D: drive
         
         # Gemini API Key
-        self.GEMINI_API_KEY = "AIzaSyCK6YT332KT79i2JvgJ6Jjes76R2I1Dtk8"
+        self.GEMINI_API_KEY = "os.environ.get("GEMINI_API_KEY")"
         
         # Initialize components
         self.setup_ai()
